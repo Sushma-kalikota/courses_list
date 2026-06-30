@@ -1,6 +1,14 @@
-# CourseConnect
+# CourseConnect - Course Browsing & Enquiry Platform
 
-A React application that allows users to browse available courses and submit enquiries for a specific course.
+A React application that allows users to browse available courses and submit enquiries...
+
+## Project Overview
+This project demonstrates full-stack front-end development skills including:
+- Dynamic data fetching and state management
+- Client-side routing and navigation
+- Form handling with React Hooks
+- REST API integration
+- Responsive UI design
 
 ## Features
 - Browse a list of courses fetched from a JSON Server backend
